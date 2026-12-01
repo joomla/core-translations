@@ -2,8 +2,8 @@
 <extension type="package" method="upgrade">
 	<name>French (fr-FR) Language pack</name>
 	<packagename>fr-FR</packagename>
-	<version>6.2.1.1</version>
-	<creationDate/>
+	<version>6.2.2.1</version>
+	<creationDate>2026-12-01</creationDate>
 	<author>Joomla! Project - French translation team</author>
 	<authorEmail>traduction@joomla.fr</authorEmail>
 	<authorUrl>www.joomla.fr</authorUrl>
@@ -12,10 +12,10 @@
 	<url>https://github.com/joomla/joomla-cms</url>
 	<packager>Joomla! Project - French translation team</packager>
 	<packagerurl>www.joomla.fr</packagerurl>
-	<description><![CDATA[<div style="background: #dbe4f0; color: #444; text-align: left; padding: 10px;">
+	<description><![CDATA[<div style="background: #dbe4f0; color: #444; text-align: left; padding: 10px 15px;">
 <h3>Joomla! 6 Full French (fr-FR) Language Package</h3>
 <h3>Pack de langue Joomla! 6 français (fr-FR) complet</h3>
-<div>www.joomla.fr - <a href="mailto:traduction@joomla.fr">traduction@joomla.fr</a></div>
+<div>www.joomla.fr - <a href="mailto:traduction@joomla.fr" style="color: #444;">traduction@joomla.fr</a></div>
 </div>]]></description>
 	<blockChildUninstall>true</blockChildUninstall>
 	<files>
