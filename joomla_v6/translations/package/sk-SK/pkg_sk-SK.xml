@@ -2,7 +2,7 @@
 <extension type="package" method="upgrade">
 	<name>Slovak (sk-SK) Language Pack</name>
 	<packagename>sk-SK</packagename>
-	<version>6.2.1.1</version>
+	<version>6.2.2.1</version>
 	<creationDate>2026-11</creationDate>
 	<author>Slovak translation team : Peter Michnica</author>
 	<authorEmail>sk.joomla.provider554@passinbox.com</authorEmail>
@@ -12,7 +12,7 @@
 	<url>https://github.com/joomla/joomla-cms</url>
 	<packager>Slovak translation team : Peter Michnica</packager>
 	<packagerurl>www.joomla.org</packagerurl>
-	<description><![CDATA[Jazykový balík sk-SK]]></description>
+	<description><![CDATA[Jazykový balíček sk-SK]]></description>
 	<blockChildUninstall>true</blockChildUninstall>
 	<files>
 		<folder type="language" client="site" id="sk-SK">language/sk-SK</folder>
