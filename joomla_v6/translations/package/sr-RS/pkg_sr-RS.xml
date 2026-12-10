@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <extension type="package" method="upgrade">
-	<name>Српска ћирилица (sr-RS) језички пакет</name>
+	<name>Језички пакет за српски (ћирилица, sr-RS)</name>
 	<packagename>sr-RS</packagename>
 	<version>6.2.3.1</version>
 	<creationDate>децембар 2026</creationDate>
@@ -35,7 +35,7 @@
 		<folder type="language" client="api" id="sr-RS">api/language/sr-RS</folder>
 	</files>
 	<updateservers>
-		<server type="collection" priority="1" name="Акредитовани Joomla! преводи">
+		<server type="collection" priority="1" name="Акредитовани преводи Џумле">
 			https://update.joomla.org/language/translationlist_6.xml
 		</server>
 	</updateservers>

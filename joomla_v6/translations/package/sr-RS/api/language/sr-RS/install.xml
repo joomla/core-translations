@@ -9,7 +9,7 @@
 	<authorUrl>https://www.bardak.rs</authorUrl>
 	<copyright>Copyright (C) 2020 - 2018 Open Source Matters. All rights reserved.</copyright>
 	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
-	<description>sr-RS api језик</description>
+	<description>Језик за API (sr-RS)</description>
 	<files>
 		<folder>/</folder>
 		<filename file="meta">install.xml</filename>
