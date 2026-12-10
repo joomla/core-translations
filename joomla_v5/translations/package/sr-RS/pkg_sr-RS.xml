@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <extension type="package" method="upgrade">
-	<name>Српска ћирилица (sr-RS) језички пакет</name>
+	<name>Језички пакет за српски (ћирилица, sr-RS)</name>
 	<packagename>sr-RS</packagename>
-	<version>5.4.11.1</version>
-	<creationDate>октобар 2026</creationDate>
+	<version>5.4.13.1</version>
+	<creationDate>децембар 2026</creationDate>
 	<author>Саша Матић и Горан Нешић</author>
 	<authorEmail>prevod@bardak.rs</authorEmail>
 	<authorUrl>https://www.bardak.rs</authorUrl>
@@ -35,7 +35,7 @@
 		<folder type="language" client="api" id="sr-RS">api/language/sr-RS</folder>
 	</files>
 	<updateservers>
-		<server type="collection" priority="1" name="Акредитовани Joomla! преводи">
+		<server type="collection" priority="1" name="Акредитовани преводи Џумле">
 			https://update.joomla.org/language/translationlist_5.xml
 		</server>
 	</updateservers>
