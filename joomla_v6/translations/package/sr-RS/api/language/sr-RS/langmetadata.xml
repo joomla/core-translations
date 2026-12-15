@@ -6,7 +6,7 @@
 	<author>Саша Матић и Горан Нешић</author>
 	<authorEmail>prevod@bardak.rs</authorEmail>
 	<authorUrl>https://www.bardak.rs</authorUrl>
-	<copyright>Copyright (C) 2020 - 2018 Open Source Matters. All rights reserved.</copyright>
+	<copyright>Copyright (C) 2020 Open Source Matters. All rights reserved.</copyright>
 	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
 	<description><![CDATA[Језик за API (sr-RS)]]></description>
 	<metadata>
@@ -14,7 +14,7 @@
 		<nativeName>Српска ћирилица (Република Србија)</nativeName>
 		<tag>sr-RS</tag>
 		<rtl>0</rtl>
-		<locale>sr_RS.utf8, sr_RS.UTF-8, sr_RS, sr_RS, sr, српски, срб, ћирилица, српска ћирилица, србија</locale>
+		<locale>sr_RS.utf8, sr_RS.UTF-8, sr_RS, sr_RS, sr, serbian, srpski, srb, cirilica, srpski cirilica, serbian cyrillic, serbia, srbija</locale>
 		<firstDay>0</firstDay>
 		<weekEnd>0,6</weekEnd>
 		<calendar>gregorian</calendar>
