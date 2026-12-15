@@ -14,7 +14,7 @@
 		<nativeName>Српска ћирилица (Република Србија)</nativeName>
 		<tag>sr-RS</tag>
 		<rtl>0</rtl>
-		<locale>sr_RS.utf8, sr_RS.UTF-8, sr_RS, sr_RS, sr, српски, срб, ћирилица, српска ћирилица, србија</locale>
+		<locale>sr_RS.utf8, sr_RS.UTF-8, sr_RS, sr_RS, sr, serbian, srpski, srb, cirilica, srpski cirilica, serbian cyrillic, serbia, srbija</locale>
 		<firstDay>0</firstDay>
 		<weekEnd>0,6</weekEnd>
 		<calendar>gregorian</calendar>
