@@ -41,7 +41,7 @@ abstract class Sr_RSLocalise
             return ['ONE', '1'];
         }
 
-        return ['OTHER', 'MORE'];
+        return in_array($count % 10, [2, 3, 4], true) && !in_array($count % 100, [12, 13, 14], true) ? ['2', 'FEW', 'OTHER', 'MORE'] : ['OTHER', 'MORE'];
     }
 
     /**
